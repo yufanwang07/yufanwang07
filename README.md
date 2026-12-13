@@ -1,7 +1,7 @@
 **You might know me as SkyeNXT. I build lots of random stuff, here's what I'm featuring rn:**
 
 - battlecode competitor that plays krillion? go do today's [battallion](https://battallion.pantheonofducks.com/)
-- go install [provenance](https://github.com/yufanwang07/provenance-browser) cuz claude in chrome uses far too much usage
+- go install [provenance-browser](https://github.com/yufanwang07/provenance-browser) cuz claude in chrome uses far too much usage
 - oh u don't even have claude / codex runs out too fast? try out [provenance](https://github.com/yufanwang07/provenance)
 - I run [prominence-chan](https://github.com/prominence-chan), my ai agent. it does a lot of my building, so some projects/commits live on its account
 - wannabe algorithmic trader. here's how i'm doing live:
