@@ -1,6 +1,6 @@
 **You might know me as SkyeNXT. I build lots of random stuff, here's what I'm featuring rn:**
 
-- battlecode competitor that plays krillion? go do today's [battallion](https://battallion.pantheonofducks.com/)
+- battlecode competitor that plays krillion? go do today's [battallion](https://battallion.skyenxt.com/)
 - go install [provenance-browser](https://github.com/yufanwang07/provenance-browser) cuz claude in chrome uses far too much usage
 - oh u don't even have claude / codex runs out too fast? try out [provenance](https://github.com/yufanwang07/provenance)
 - building [Olympus](https://olympus.pantheonofducks.com), a beyond SOTA long-horizon strategy/reasoning harness.
