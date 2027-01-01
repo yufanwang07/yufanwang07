@@ -1,9 +1,9 @@
-**You might know me as SkyeNXT. I build lots of random stuff, here's what I'm featuring rn:**
+**You might know me as SkyeNXT. I build whatever I find interesting, here's what I'm featuring rn:**
 
+- building [Olympus](https://olympus.pantheonofducks.com) (in private access), a beyond SOTA long-horizon strategy/reasoning harness.
 - battlecode competitor that plays krillion? go do today's [battallion](https://battallion.skyenxt.com/)
 - go install [provenance-browser](https://github.com/yufanwang07/provenance-browser) cuz claude in chrome uses far too much usage
-- oh u don't even have claude / codex runs out too fast? try out [provenance](https://github.com/yufanwang07/provenance)
-- building [Olympus](https://olympus.pantheonofducks.com), a beyond SOTA long-horizon strategy/reasoning harness.
+- don't even have claude, or codex runs out too fast? try out [provenance](https://github.com/yufanwang07/provenance)
 - I run [prominence-chan](https://github.com/prominence-chan), my ai agent. it does a lot of my building, so some projects/commits live on its account
 - wannabe algorithmic trader. here's how i'm doing live:
 <p align="left">
